@@ -1,0 +1,86 @@
+name: Build Android Release APKs (32-bit and 64-bit)
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      - master
+
+permissions:
+  contents: read
+
+concurrency:
+  group: android-release-apks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-release:
+    name: Build ARM Release APKs (unsigned for local signing)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.38.9'
+          channel: stable
+          cache: true
+
+      - name: Get Flutter dependencies
+        working-directory: app
+        run: flutter pub get
+
+      - name: Build ARM 32-bit and ARM 64-bit Release APKs
+        working-directory: app
+        run: flutter build apk --release --target-platform android-arm,android-arm64 --split-per-abi
+
+      - name: Check architectures and stage unsigned APKs
+        working-directory: app
+        run: |
+          set -euo pipefail
+          version="$(sed -n 's/^version: *\([^+]*\).*/\1/p' pubspec.yaml)"
+          test -n "$version"
+          output='build/app/outputs/flutter-apk'
+          arm32="$output/app-armeabi-v7a-release.apk"
+          arm64="$output/app-arm64-v8a-release.apk"
+          test -s "$arm32"
+          test -s "$arm64"
+          unzip -Z1 "$arm32" | grep -q 'lib/armeabi-v7a/libapp.so'
+          unzip -Z1 "$arm64" | grep -q 'lib/arm64-v8a/libapp.so'
+          mkdir -p build/ci-apks
+          cp "$arm32" "build/ci-apks/Store_Tarmanini_${version}_32bit_Release_UNSIGNED.apk"
+          cp "$arm64" "build/ci-apks/Store_Tarmanini_${version}_64bit_Release_UNSIGNED.apk"
+          sha256sum build/ci-apks/*.apk > build/ci-apks/SHA256SUMS_UNSIGNED.txt
+
+      - name: Upload ARM 32-bit unsigned Release APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Store-Tarmanini-1.2.9-ARM32-Release-Unsigned
+          path: app/build/ci-apks/*_32bit_Release_UNSIGNED.apk
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Upload ARM 64-bit unsigned Release APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Store-Tarmanini-1.2.9-ARM64-Release-Unsigned
+          path: app/build/ci-apks/*_64bit_Release_UNSIGNED.apk
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Upload unsigned APK checksums
+        uses: actions/upload-artifact@v4
+        with:
+          name: Store-Tarmanini-1.2.9-Unsigned-SHA256
+          path: app/build/ci-apks/SHA256SUMS_UNSIGNED.txt
+          if-no-files-found: error
+          retention-days: 30

@@ -1,0 +1,106 @@
+00:00 +0: loading /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/app_config_test.dart
+00:00 +0: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/app_config_test.dart: bundled Supabase configuration uses only public client credentials
+00:00 +1: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/demo_product_test.dart: demo flag is read and written
+00:00 +2: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/app_config_test.dart: allows only public client credentials over HTTPS
+00:00 +3: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/app_config_test.dart: allows only public client credentials over HTTPS
+00:00 +4: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/app_startup_test.dart: (setUpAll)
+00:00 +4: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/app_startup_test.dart: first launch skips connection setup and opens guest storefront
+00:02 +5: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/store_collection_filters_test.dart: store filters expose offers and trends beside categories
+00:02 +6: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: sign-in validates email and password without calling a backend
+00:02 +7: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: sign-in validates email and password without calling a backend
+00:02 +8: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: auth language action updates all visible labels through settings
+00:02 +9: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: auth language action updates all visible labels through settings
+00:02 +10: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: auth language action updates all visible labels through settings
+00:02 +11: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: auth language action updates all visible labels through settings
+00:02 +12: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: auth language action updates all visible labels through settings
+00:02 +13: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: auth language action updates all visible labels through settings
+00:02 +14: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: auth language action updates all visible labels through settings
+00:02 +15: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: auth language action updates all visible labels through settings
+00:02 +16: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: auth language action updates all visible labels through settings
+00:02 +17: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: auth language action updates all visible labels through settings
+00:02 +18: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: auth language action updates all visible labels through settings
+00:02 +19: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: auth language action updates all visible labels through settings
+00:02 +20: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: auth language action updates all visible labels through settings
+00:02 +21: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: auth language action updates all visible labels through settings
+00:02 +22: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: signup requires a strong password and matching confirmation
+00:03 +23: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/product_image_editor_test.dart: crop result is previewed and only returned after acceptance
+00:03 +24: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/product_image_editor_test.dart: crop result is previewed and only returned after acceptance
+00:03 +25: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/product_image_editor_test.dart: crop result is previewed and only returned after acceptance
+00:04 +26: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/product_image_editor_test.dart: crop result is previewed and only returned after acceptance
+00:04 +27: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/product_image_editor_test.dart: crop result is previewed and only returned after acceptance
+00:05 +28: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/product_image_editor_test.dart: crop result is previewed and only returned after acceptance
+00:05 +29: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/auth/login_page_test.dart: login page shows store branding and toggles password visibility
+00:06 +30: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/auth/login_page_test.dart: login page shows store branding and toggles password visibility
+00:06 +31: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/auth/login_page_test.dart: login page shows store branding and toggles password visibility
+00:06 +32: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/auth/login_page_test.dart: login page shows store branding and toggles password visibility
+00:06 +33: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/auth/login_page_test.dart: login page shows store branding and toggles password visibility
+00:06 +34: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/auth/login_page_test.dart: login page shows store branding and toggles password visibility
+00:06 +35: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/auth/login_page_test.dart: login page shows store branding and toggles password visibility
+00:06 +36: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/auth/login_page_test.dart: login page shows store branding and toggles password visibility
+00:06 +37: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/auth/login_page_test.dart: login page shows store branding and toggles password visibility
+00:06 +38: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: currency switch without verified rate keeps original currency and amounts
+00:07 +39: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: non-finite cost cannot crash margin preview or pass validation
+00:07 +40: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: non-finite cost cannot crash margin preview or pass validation
+00:07 +41: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: non-finite cost cannot crash margin preview or pass validation
+00:07 +42: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: non-finite cost cannot crash margin preview or pass validation
+00:07 +43: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: non-finite cost cannot crash margin preview or pass validation
+00:07 +44: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: non-finite cost cannot crash margin preview or pass validation
+00:07 +45: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: non-finite cost cannot crash margin preview or pass validation
+00:07 +46: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: non-finite cost cannot crash margin preview or pass validation
+00:07 +47: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: non-finite cost cannot crash margin preview or pass validation
+00:07 +48: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: non-finite cost cannot crash margin preview or pass validation
+00:07 +49: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: non-finite cost cannot crash margin preview or pass validation
+00:07 +50: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: non-finite cost cannot crash margin preview or pass validation
+00:07 +51: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/core/cart_controller_test.dart: queued writes and account changes preserve both account carts
+00:07 +52: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: quick add accepts one name, selling price and no other data
+00:07 +53: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: quick add accepts one name, selling price and no other data
+00:07 +54: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: quick add accepts one name, selling price and no other data
+00:07 +55: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: quick add accepts one name, selling price and no other data
+00:07 +56: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: quick add accepts one name, selling price and no other data
+00:07 +57: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: quick add accepts one name, selling price and no other data
+00:07 +58: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: quick add accepts one name, selling price and no other data
+00:07 +59: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: quick add accepts one name, selling price and no other data
+00:07 +60: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: quick add accepts one name, selling price and no other data
+00:07 +61: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: quick add accepts one name, selling price and no other data
+00:07 +62: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: quick add accepts one name, selling price and no other data
+00:07 +63: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: quick add accepts one name, selling price and no other data
+00:08 +64: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: English-only name is accepted without Arabic or a category
+00:08 +65: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: English-only name is accepted without Arabic or a category
+00:08 +66: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: English-only name is accepted without Arabic or a category
+00:08 +67: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: English-only name is accepted without Arabic or a category
+00:08 +68: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: English-only name is accepted without Arabic or a category
+00:08 +69: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: English-only name is accepted without Arabic or a category
+00:08 +70: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: English-only name is accepted without Arabic or a category
+00:08 +71: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: English-only name is accepted without Arabic or a category
+00:08 +72: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: English-only name is accepted without Arabic or a category
+00:08 +73: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: English-only name is accepted without Arabic or a category
+00:08 +74: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: English-only name is accepted without Arabic or a category
+00:08 +75: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: English-only name is accepted without Arabic or a category
+00:08 +76: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: private cost is normalized with selling price and allows a loss
+00:09 +77: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: private cost is normalized with selling price and allows a loss
+00:09 +78: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: private cost is normalized with selling price and allows a loss
+00:09 +79: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: private cost is normalized with selling price and allows a loss
+00:09 +80: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: private cost is normalized with selling price and allows a loss
+00:09 +81: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: private cost is normalized with selling price and allows a loss
+00:09 +82: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: private cost is normalized with selling price and allows a loss
+00:09 +83: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: private cost is normalized with selling price and allows a loss
+00:09 +84: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: private cost is normalized with selling price and allows a loss
+00:09 +85: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: private cost is normalized with selling price and allows a loss
+00:09 +86: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: existing private cost loads and can explicitly be cleared
+00:09 +87: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: existing private cost loads and can explicitly be cleared
+00:09 +88: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: existing private cost loads and can explicitly be cleared
+00:09 +89: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: existing private cost loads and can explicitly be cleared
+00:09 +90: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: existing private cost loads and can explicitly be cleared
+00:09 +91: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: existing private cost loads and can explicitly be cleared
+00:09 +92: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/core/store_widgets_test.dart: rate notice blocks checkout without suggesting USD
+00:10 +93: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/core/store_widgets_test.dart: rate notice blocks checkout without suggesting USD
+00:10 +94: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/core/store_widgets_test.dart: rate notice blocks checkout without suggesting USD
+00:10 +95: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: changing entry currency converts cost and prices together
+00:10 +96: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/core/store_widgets_test.dart: product card never falls back to USD
+00:10 +97: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: variant rows can be added, edited, deactivated, and removed
+00:10 +98: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: variant rows can be added, edited, deactivated, and removed
+00:11 +99: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: saving locks every field and prevents duplicate submit
+00:11 +100: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: saved product images keep their gallery order in the draft
+00:12 +101: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: image editor can return the original without changing it
+00:12 +102: /home/ubuntu/work/Store_Tarmanini_Project_1.2.6/app/test/admin/admin_editor_test.dart: category errors have safe messages and a working retry
+00:12 +103: All tests passed!

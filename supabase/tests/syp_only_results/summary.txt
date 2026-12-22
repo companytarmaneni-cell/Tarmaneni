@@ -1,0 +1,17 @@
+PASS: fresh standalone schema embeds the byte-identical SYP and delivery-by-phone migrations
+PASS: fresh standalone schema installs and delivery-by-phone migration reruns safely
+PASS: fresh: 22 final-state SYP RPC/schema assertions
+PASS: upgrade halts with a clear error when a non-settled order references a product
+PASS: blocked upgrade rolls back all changes, including cleanup and pricing DDL
+PASS: legacy upgrade and delivery-by-phone migration succeed and rerun safely
+PASS: upgrade drops FX table and clears the entire catalog
+PASS: catalog wipe queues stored image paths before cascade deletion
+PASS: historical order-item snapshots survive unchanged and product FK becomes NULL
+PASS: historical order identity, amounts, status and account remain unchanged
+PASS: delivery fee settings are removed from the active store schema
+PASS: existing customer account remains intact
+PASS: categories are preserved
+PASS: order_items product FK uses ON DELETE SET NULL
+PASS: upgrade: 22 final-state SYP RPC/schema assertions
+ALL SYP-ONLY TESTS PASSED using disposable local PostgreSQL only; no live Supabase/Storage calls.
+Isolated SYP test databases removed.

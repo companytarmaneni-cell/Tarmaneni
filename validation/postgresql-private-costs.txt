@@ -1,0 +1,44 @@
+PASS: fresh-install schema ends with the exact private-cost migration
+PASS: full fresh schema including demo/private-cost migrations executes and reruns
+PASS: fresh: 140 existing integration assertions/error expectations
+PASS: fresh: private-cost migration preserves all existing financial rows
+PASS: lvc_cost_test_6483_fresh: migration rerun never rewrites prices, stocks, orders, items or checkout currencies/rates
+PASS: lvc_cost_test_6483_fresh: migration rerun preserves private cost values and timestamps
+PASS: lvc_cost_test_6483_fresh: migration rerun never reactivates/reorders admin-hidden General
+PASS: lvc_cost_test_6483_fresh: rerun removes stale cost policies and column grants
+PASS: fresh: 91 private-cost/sparse-save assertions/error expectations
+PASS: 12 simultaneous identical requests: no deadlock/timeouts
+PASS: all identical retries succeed
+PASS: identical retries return the same order UUID
+PASS: one order and one deduction under concurrent idempotency
+PASS: same request ID / differing payload: no deadlock/timeouts
+PASS: one conflicting payload succeeds and the other fails request_conflict
+PASS: conflict deducts only winning quantity
+PASS: oversell contention: no deadlock/timeouts
+PASS: concurrent orders cannot oversell: six sales, stock two
+PASS: reversed multi-product line order: no deadlock/timeouts
+PASS: deterministic row locks handle reversed payload order
+PASS: customer/admin simultaneous cancellation: no deadlock/timeouts
+PASS: exactly one concurrent cancellation wins
+PASS: concurrent cancellation restores original variant once
+PASS: archive/save concurrent with cancellation: no deadlock/timeouts
+PASS: archive/cancel race preserves refs and stock
+PASS: delete concurrent with checkout: no deadlock/timeouts
+PASS: delete/checkout race either deletes first or retains unsettled product
+PASS: delete/checkout cannot commit an order with a lost stock reference
+PASS: new variant UUID collision across products: no deadlock/timeouts
+PASS: foreign variant UUID collision cannot overwrite another product
+PASS: numeric total overflow rejects atomically
+Concurrent real-session suite finished.
+PASS: private cost edit racing with 11 cost-omitting saves: no deadlock/timeouts
+PASS: concurrent cost-omitting saves cannot erase a committed explicit cost update
+PASS: upgrade: 143 existing integration assertions/error expectations
+PASS: upgrade: private-cost migration preserves all existing financial rows
+PASS: renamed slug CHECK is extended without dropping unrelated category checks
+PASS: lvc_cost_test_6483_upgrade: migration rerun never rewrites prices, stocks, orders, items or checkout currencies/rates
+PASS: lvc_cost_test_6483_upgrade: migration rerun preserves private cost values and timestamps
+PASS: lvc_cost_test_6483_upgrade: migration rerun never reactivates/reorders admin-hidden General
+PASS: lvc_cost_test_6483_upgrade: rerun removes stale cost policies and column grants
+PASS: upgrade: 91 private-cost/sparse-save assertions/error expectations
+ALL PRIVATE-COST POSTGRESQL TESTS PASSED. No live Supabase changes or network calls.
+Isolated private-cost test databases removed.

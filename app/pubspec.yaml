@@ -1,0 +1,39 @@
+name: lvc_tarmani
+description: Arabic and English fashion store with secure Supabase orders.
+publish_to: 'none'
+version: 1.2.9+13
+
+environment:
+  sdk: '>=3.10.0 <4.0.0'
+  flutter: '>=3.38.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  supabase_flutter: ^2.8.0
+  intl: any
+  image_picker: ^1.1.2
+  crop_your_image: ^2.0.1
+  image: ^4.13.1
+  provider: ^6.1.5
+  shared_preferences: ^2.5.3
+  url_launcher: ^6.3.2
+  uuid: ^4.5.2
+  # excel 4.x requires archive 3.x and conflicts with image 4.13.x.
+  # Generate standard OOXML directly using the existing archive 4.x.
+  archive: ^4.7.1
+  xml: ^6.5.0
+  # 0.4+ requires a newer Flutter/Dart SDK than this application supports.
+  file_saver: ^0.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/brand/store_tarmanini_icon.png
